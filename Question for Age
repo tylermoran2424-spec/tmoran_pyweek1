@@ -1,0 +1,11 @@
+# Ask the user for their age
+age_input = input("Enter your age: ")
+
+# Show what data type input() returns
+print("The type of your input is:", type(age_input))
+
+# Convert the age to an integer
+age_number = int(age_input)
+
+# Print a message using the converted number
+print("In 5 years, you will be:", age_number + 5)
